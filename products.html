@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collection | Maison Alfazema</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">MAISON ALFAZEMA</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Collection</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>The Collection</h1>
+        <div id="product-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 2rem;">
+            <!-- Dynamic items loaded via Google Apps Script endpoint -->
+            <p>Loading catalog...</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Maison Alfazema.</p>
+    </footer>
+
+    <script src="js/products.js"></script>
+</body>
+</html>

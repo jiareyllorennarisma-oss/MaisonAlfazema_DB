@@ -1,0 +1,150 @@
+:root {
+  --bg-color: #f9f8f6;
+  --text-color: #1a1a1a;
+  --accent-color: #c5a059; /* Muted gold */
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 5%;
+  border-bottom: 1px solid #e0deda;
+}
+
+.logo {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+  text-decoration: none;
+  color: var(--text-color);
+}
+
+nav a {
+  margin-left: 2rem;
+  text-decoration: none;
+  color: var(--text-color);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--accent-color);
+}
+
+.hero {
+  padding: 8rem 5%;
+  text-align: center;
+  background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=80') center/cover;
+  color: #fff;
+}
+
+.hero h1 {
+  font-family: var(--font-serif);
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background: var(--text-color);
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.8rem;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: var(--accent-color);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+}
+
+footer {
+  text-align: center;
+  padding: 3rem;
+  border-top: 1px solid #e0deda;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* AI Assistant Widget */
+#ai-chat-widget {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 1000;
+}
+#ai-toggle-btn {
+  background: var(--text-color);
+  color: #fff;
+  border: none;
+  padding: 1rem 1.55rem;
+  border-radius: 50px;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+#ai-chat-box {
+  display: none;
+  width: 320px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  margin-bottom: 0.5rem;
+  overflow: hidden;
+}
+.ai-header {
+  background: var(--text-color);
+  color: #fff;
+  padding: 1rem;
+  font-family: var(--font-serif);
+}
+.ai-body {
+  height: 250px;
+  padding: 1rem;
+  overflow-y: auto;
+  font-size: 0.9rem;
+}
+.ai-footer {
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+.ai-footer input {
+  flex: 1;
+  border: none;
+  padding: 0.8rem;
+  outline: none;
+}
+.ai-footer button {
+  background: var(--accent-color);
+  color: #fff;
+  border: none;
+  padding: 0 1rem;
+  cursor: pointer;
+}
